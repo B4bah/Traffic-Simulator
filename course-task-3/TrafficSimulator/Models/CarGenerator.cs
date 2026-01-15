@@ -31,6 +31,20 @@ namespace TrafficSimulator.Models
             return result;
         }
 
+        public bool CanGenerateCar(IEnumerable<Car> existingCars)
+        {
+            foreach (var cell in _map.Cells)
+            {
+                if (cell.Element is EntryPoint)
+                {
+                    bool occupied = existingCars.Any(c => c.CurrentCell == cell);
+                    if (!occupied)
+                        return true;
+                }
+            }
+            return false;
+        }
+
         private Direction GetInitialDirection(Cell cell)
         {
             foreach (Direction dir in Enum.GetValues(typeof(Direction)))

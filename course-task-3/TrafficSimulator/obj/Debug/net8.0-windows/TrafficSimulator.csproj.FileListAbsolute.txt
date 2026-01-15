@@ -12,3 +12,4 @@ C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\ref
 C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.pdb
 C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.genruntimeconfig.cache
 C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\ref\TrafficSimulator.dll
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.sourcelink.json

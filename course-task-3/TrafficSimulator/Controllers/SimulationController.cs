@@ -6,8 +6,11 @@ namespace TrafficSimulator.Controllers
     {
         private readonly Map _map;
         private readonly CarGenerator _generator;
+        private int _stepCount = 0;
 
         public List<Car> Cars { get; } = new();
+        public GameStatus Status { get; private set; } = GameStatus.Running;
+        public event Action? GameStatusChanged;
 
         public SimulationController(Map map)
         {
@@ -17,10 +20,33 @@ namespace TrafficSimulator.Controllers
 
         public void NextStep()
         {
-            // 1. Генерация машин
-            var newCars = _generator.GenerateCars(Cars);
+            if (Status == GameStatus.GameOver)
+                return;
 
-            Cars.AddRange(newCars);
+            _stepCount++;
+
+            // 1. Генерация машин (каждый второй тик)
+            if (_stepCount % 2 == 0)
+            {
+                var newCars = _generator.GenerateCars(Cars);
+
+                // Проверяем возможность генерации новых машин
+                var entryPoints = _map.Cells.Where(c => c.Element is EntryPoint).ToList();
+                var occupiedEntryPoints = Cars.Where(c => c.CurrentCell.Element is EntryPoint)
+                                              .Select(c => c.CurrentCell)
+                                              .ToList();
+
+                // Если есть EntryPoint, но ни одной машины не было сгенерировано
+                // (все EntryPoint заняты)
+                if (entryPoints.Any() && newCars.Count == 0)
+                {
+                    Status = GameStatus.GameOver;
+                    GameStatusChanged?.Invoke();
+                    return;
+                }
+
+                Cars.AddRange(newCars);
+            }
 
             // 2. Рассчитываем перемещения
             var moves = new Dictionary<Car, Cell>();
@@ -139,5 +165,13 @@ namespace TrafficSimulator.Controllers
             Direction.Left => Direction.Up,
             _ => dir
         };
+
+        public void Restart()
+        {
+            Status = GameStatus.Running;
+            _stepCount = 0;
+            Cars.Clear();
+            GameStatusChanged?.Invoke();
+        }
     }
 }
