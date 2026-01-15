@@ -1,0 +1,2 @@
+C:\Files\for-uni\oop\course-task\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Files\for-uni\oop\course-task\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache

@@ -1,0 +1,4 @@
+C:\Files\for-uni\oop\course-task\TrafficSimulator\obj\Debug\TrafficSimulator.csproj.AssemblyReference.cache
+C:\Files\for-uni\oop\course-task\TrafficSimulator\obj\Debug\TrafficSimulator.Properties.Resources.resources
+C:\Files\for-uni\oop\course-task\TrafficSimulator\obj\Debug\TrafficSimulator.csproj.GenerateResource.cache
+C:\Files\for-uni\oop\course-task\TrafficSimulator\obj\Debug\TrafficSimulator.csproj.CoreCompileInputs.cache

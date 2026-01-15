@@ -1,0 +1,231 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0" version="28.2.8">
+  <diagram name="Page-1" id="D7TNuMY-B_nfO5kY9nQu">
+    <mxGraphModel dx="2515" dy="803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="190" width="1090" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-4" value="&lt;b&gt;Система аэропорта&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="200" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-35" value="&lt;u&gt;&lt;i&gt;Обработка пассажира и багажа&lt;/i&gt;&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="245" y="250" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-59" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-36" target="jTeVBfQH-YDwCf1YaUhV-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-36" value="Пройти досмотр" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-220" y="330" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-63" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-37" target="jTeVBfQH-YDwCf1YaUhV-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-37" value="Провести досмотр пассажира" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-100" y="325" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-60" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-38" target="jTeVBfQH-YDwCf1YaUhV-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-38" value="&lt;div&gt;Пройти регистрацию&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="30" y="335" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-64" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-39" target="jTeVBfQH-YDwCf1YaUhV-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-39" value="Зарегистрировать пассажира" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="160" y="325" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-65" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-40" target="jTeVBfQH-YDwCf1YaUhV-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-40" value="Принять багаж" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="425" y="335" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-61" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-41" target="jTeVBfQH-YDwCf1YaUhV-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-41" value="Сдать багаж" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="300" y="335" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-62" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-42" target="jTeVBfQH-YDwCf1YaUhV-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-42" value="Пройти посадку на рейс" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="550" y="330" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-66" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-43" target="jTeVBfQH-YDwCf1YaUhV-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-43" value="Посадить пассажира на рейс" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="690" y="325" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-44" value="&lt;i&gt;&lt;u&gt;Обработка воздушного судна&lt;/u&gt;&lt;/i&gt;" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-100" y="450" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-45" value="&lt;u&gt;&lt;i&gt;Обеспечение авиационной безопасности&lt;/i&gt;&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="550" y="450" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-46" value="Запланировать обслуживание воздушного суднам" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-220" y="535" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-85" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-47">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="755" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-47" value="Выполнить погрузку багажа" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-50" y="547.5" width="110" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-69" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-48" target="jTeVBfQH-YDwCf1YaUhV-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-48" value="Контролирование заходом на взлёт и посадку" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="450" y="540" width="130" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-84" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-49" target="jTeVBfQH-YDwCf1YaUhV-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-49" value="Контролирование самолётами в воздушном пространстве" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="660" y="535" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-50" value="&lt;div&gt;Пассажир&lt;/div&gt;" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-440" y="375" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-51" value="Авиакомпания" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="920" y="385" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-52" value="Сотрудник безопасности" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-270" y="720" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-53" value="Агент по регистрации" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="90" y="720" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-54" value="Сотрудник пограничного контроля" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="-90" y="715" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-55" value="Сотрудник таможенного контроля" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="270" y="712.5" width="100" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-56" value="Сотрудник перронного обслуживания" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="640" y="710" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-57" value="Агент по посадке" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="450" y="720" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-68" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-67" target="jTeVBfQH-YDwCf1YaUhV-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-67" value="Выполнить перелёт" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="95" y="553.75" width="100" height="42.5" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-70" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-46" target="jTeVBfQH-YDwCf1YaUhV-44">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="590" as="sourcePoint" />
+            <mxPoint x="330" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-71" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-47" target="jTeVBfQH-YDwCf1YaUhV-44">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="590" as="sourcePoint" />
+            <mxPoint x="330" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-72" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-44" target="jTeVBfQH-YDwCf1YaUhV-67">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="610" as="sourcePoint" />
+            <mxPoint x="170" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-73" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-36" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="630" as="sourcePoint" />
+            <mxPoint x="300" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-74" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.78;exitY=0.117;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-37" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="630" as="sourcePoint" />
+            <mxPoint x="380" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-75" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-38" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="460" as="sourcePoint" />
+            <mxPoint x="190" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-76" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-39" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="620" as="sourcePoint" />
+            <mxPoint x="170" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-77" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-41" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="490" as="sourcePoint" />
+            <mxPoint x="350" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-78" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-40" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="320" y="480" as="sourcePoint" />
+            <mxPoint x="370" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-79" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-42" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="460" as="sourcePoint" />
+            <mxPoint x="380" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-80" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-43" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="300" as="sourcePoint" />
+            <mxPoint x="690" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-81" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-48" target="jTeVBfQH-YDwCf1YaUhV-45">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="610" as="sourcePoint" />
+            <mxPoint x="310" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-82" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-49" target="jTeVBfQH-YDwCf1YaUhV-45">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="290" y="620" as="sourcePoint" />
+            <mxPoint x="340" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-83" value="Служба управления воздушным простанством" style="whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="770" y="705" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-91" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-86" target="jTeVBfQH-YDwCf1YaUhV-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-86" value="Пройти проверку документов" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-92" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-88" target="jTeVBfQH-YDwCf1YaUhV-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-88" value="Проверить документы пассажира" style="ellipse;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="310" y="410" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-89" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-86">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="590" as="sourcePoint" />
+            <mxPoint x="260" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jTeVBfQH-YDwCf1YaUhV-90" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="jTeVBfQH-YDwCf1YaUhV-88" target="jTeVBfQH-YDwCf1YaUhV-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="540" as="sourcePoint" />
+            <mxPoint x="310" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

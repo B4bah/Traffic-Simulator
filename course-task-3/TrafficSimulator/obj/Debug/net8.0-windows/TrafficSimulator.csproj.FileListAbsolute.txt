@@ -1,0 +1,14 @@
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.AssemblyInfoInputs.cache
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.AssemblyInfo.cs
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.csproj.CoreCompileInputs.cache
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\bin\Debug\net8.0-windows\TrafficSimulator.exe
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\bin\Debug\net8.0-windows\TrafficSimulator.deps.json
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\bin\Debug\net8.0-windows\TrafficSimulator.runtimeconfig.json
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\bin\Debug\net8.0-windows\TrafficSimulator.dll
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\bin\Debug\net8.0-windows\TrafficSimulator.pdb
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.dll
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\refint\TrafficSimulator.dll
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.pdb
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\TrafficSimulator.genruntimeconfig.cache
+C:\Files\for-uni\oop\course-task-3\TrafficSimulator\obj\Debug\net8.0-windows\ref\TrafficSimulator.dll

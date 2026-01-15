@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\views\\simulation\\formsimulation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:views\\simulation\\formsimulation.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\views\\simulation\\formsimulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:views\\simulation\\formsimulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\views\\simulation\\formsimulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:views\\simulation\\formsimulation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\cargenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\cargenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\controllers\\simulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:controllers\\simulationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\views\\editor\\formeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:views\\editor\\formeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\debughelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\debughelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\views\\editor\\formeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:views\\editor\\formeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\controllers\\editorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:controllers\\editorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\trafficlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\trafficlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\roadsegment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\roadsegment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\serializablesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\serializablesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\serializablepoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\serializablepoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\exitpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\exitpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\entrypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\entrypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\crossroad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\crossroad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|c:\\files\\for-uni\\oop\\course-task-2\\trafficsimulator\\models\\mapelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD503D5B-BDD4-4AAF-B030-4B6C05F11CDE}|TrafficSimulator.csproj|solutionrelative:models\\mapelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormEditor.cs [Design]",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Editor\\FormEditor.cs",
+              "RelativeDocumentMoniker": "Views\\Editor\\FormEditor.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Editor\\FormEditor.cs [Design]",
+              "RelativeToolTip": "Views\\Editor\\FormEditor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T15:03:26.477Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSimulation.cs [Design]",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Simulation\\FormSimulation.cs",
+              "RelativeDocumentMoniker": "Views\\Simulation\\FormSimulation.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Simulation\\FormSimulation.cs [Design]",
+              "RelativeToolTip": "Views\\Simulation\\FormSimulation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:37:24.04Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormSimulation.Designer.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Simulation\\FormSimulation.Designer.cs",
+              "RelativeDocumentMoniker": "Views\\Simulation\\FormSimulation.Designer.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Simulation\\FormSimulation.Designer.cs",
+              "RelativeToolTip": "Views\\Simulation\\FormSimulation.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:05:20.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormSimulation.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Simulation\\FormSimulation.cs",
+              "RelativeDocumentMoniker": "Views\\Simulation\\FormSimulation.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Simulation\\FormSimulation.cs",
+              "RelativeToolTip": "Views\\Simulation\\FormSimulation.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAgwIEAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:04:52.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimulationController.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Controllers\\SimulationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SimulationController.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Controllers\\SimulationController.cs",
+              "RelativeToolTip": "Controllers\\SimulationController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:03:40.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DebugHelper.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\DebugHelper.cs",
+              "RelativeDocumentMoniker": "Models\\DebugHelper.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\DebugHelper.cs",
+              "RelativeToolTip": "Models\\DebugHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:00:46.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrafficLight.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\TrafficLight.cs",
+              "RelativeDocumentMoniker": "Models\\TrafficLight.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\TrafficLight.cs",
+              "RelativeToolTip": "Models\\TrafficLight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:00:31.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditorController.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Controllers\\EditorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EditorController.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Controllers\\EditorController.cs",
+              "RelativeToolTip": "Controllers\\EditorController.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAwwEMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:47:15.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Models\\Car.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\Car.cs",
+              "RelativeToolTip": "Models\\Car.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwFYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:39:47.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarGenerator.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\CarGenerator.cs",
+              "RelativeDocumentMoniker": "Models\\CarGenerator.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\CarGenerator.cs",
+              "RelativeToolTip": "Models\\CarGenerator.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowEwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T23:39:54.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoadSegment.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\RoadSegment.cs",
+              "RelativeDocumentMoniker": "Models\\RoadSegment.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\RoadSegment.cs",
+              "RelativeToolTip": "Models\\RoadSegment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:00:22.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SerializableSize.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\SerializableSize.cs",
+              "RelativeDocumentMoniker": "Models\\SerializableSize.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\SerializableSize.cs",
+              "RelativeToolTip": "Models\\SerializableSize.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:00:13.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormEditor.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Editor\\FormEditor.cs",
+              "RelativeDocumentMoniker": "Views\\Editor\\FormEditor.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Views\\Editor\\FormEditor.cs",
+              "RelativeToolTip": "Views\\Editor\\FormEditor.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T22:58:25.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SerializablePoint.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\SerializablePoint.cs",
+              "RelativeDocumentMoniker": "Models\\SerializablePoint.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\SerializablePoint.cs",
+              "RelativeToolTip": "Models\\SerializablePoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T12:00:04.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ExitPoint.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\ExitPoint.cs",
+              "RelativeDocumentMoniker": "Models\\ExitPoint.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\ExitPoint.cs",
+              "RelativeToolTip": "Models\\ExitPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:59:45.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EntryPoint.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\EntryPoint.cs",
+              "RelativeDocumentMoniker": "Models\\EntryPoint.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\EntryPoint.cs",
+              "RelativeToolTip": "Models\\EntryPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:59:40.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Map.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\Map.cs",
+              "RelativeDocumentMoniker": "Models\\Map.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\Map.cs",
+              "RelativeToolTip": "Models\\Map.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:59:20.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Crossroad.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\Crossroad.cs",
+              "RelativeDocumentMoniker": "Models\\Crossroad.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\Crossroad.cs",
+              "RelativeToolTip": "Models\\Crossroad.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:59:11.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MapElement.cs",
+              "DocumentMoniker": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\MapElement.cs",
+              "RelativeDocumentMoniker": "Models\\MapElement.cs",
+              "ToolTip": "C:\\Files\\for-uni\\oop\\course-task-2\\TrafficSimulator\\Models\\MapElement.cs",
+              "RelativeToolTip": "Models\\MapElement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T11:58:57.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
