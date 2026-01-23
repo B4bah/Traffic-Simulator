@@ -14,7 +14,7 @@ public enum EditorTool
 
 public class EditorController
 {
-    public Map Map { get; }
+    public Map Map { get; set; }
     public EditorTool CurrentTool { get; set; }
 
     private int? _roadStartX;
@@ -33,6 +33,13 @@ public class EditorController
     {
         Map = new Map(width, height);
     }
+
+    // Метод импорта (инкапсуляция OK)
+    public void ImportMap(Map newMap)
+    {
+        Map = newMap;  // Внутри класса — нормально
+    }
+
 
     public void HandleClick(int x, int y)
     {
@@ -124,6 +131,63 @@ public class EditorController
 
         _roadStartX = null;
         _roadStartY = null;
+    }
+
+    public bool IsValidForSimulation()
+    {
+        // 1. Есть ли входы/выходы?
+        var entries = Map.Cells.Where(c => c.Element is EntryPoint).ToList();
+        var exits = Map.Cells.Where(c => c.Element is ExitPoint).ToList();
+        if (!entries.Any() || !exits.Any())
+            return false;
+
+        // 2. Есть ли путь от хотя бы одного входа к выходу?
+        foreach (var entryCell in entries)
+        {
+            var reachable = FindReachableCells(entryCell);
+            if (reachable.Any(c => c.Element is ExitPoint))
+                return true;  // Нашёлся путь!
+        }
+        return false;
+    }
+
+    // BFS для поиска достижимых клеток (дороги → cross → дороги)
+    private HashSet<Cell> FindReachableCells(Cell start)
+    {
+        var visited = new HashSet<Cell>();
+        var queue = new Queue<Cell>();
+        queue.Enqueue(start);
+        visited.Add(start);
+
+        while (queue.Any())
+        {
+            var current = queue.Dequeue();
+            foreach (var dir in Enum.GetValues<Direction>())
+            {
+                var next = GetCellInDirection(current, dir);
+                if (next != null && !visited.Contains(next) &&
+                    (next.Element is RoadCell || next.Element is Crossroad || next.Element is ExitPoint))
+                {
+                    visited.Add(next);
+                    queue.Enqueue(next);
+                }
+            }
+        }
+        return visited;
+    }
+
+    private Cell? GetCellInDirection(Cell from, Direction dir)
+    {
+        int x = from.X, y = from.Y;
+        switch (dir)
+        {
+            case Direction.Up: y--; break;
+            case Direction.Down: y++; break;
+            case Direction.Left: x--; break;
+            case Direction.Right: x++; break;
+        }
+        if (x < 0 || y < 0 || x >= Map.Width || y >= Map.Height) return null;
+        return Map.GetCell(x, y);
     }
 
 }

@@ -1,5 +1,6 @@
 ﻿using System.Drawing;
 using System.Windows.Forms;
+using System.Linq;
 using TrafficSimulator.Controllers;
 using TrafficSimulator.Models;
 
@@ -104,6 +105,16 @@ namespace TrafficSimulator.Views
                 _canvas.Invalidate();
             };
             Controls.Add(_restartBtn);
+
+            var editorBtn = new Button { Text = "В редактор", Left = 260, Top = 80, Width = 100, Height = 30 };
+            editorBtn.Click += (_, _) =>
+            {
+                FormEditor editor = new FormEditor();
+                editor.LoadMap(_map);  // ← Через публичный метод!
+                editor.Show();
+                this.Close();
+            };
+            Controls.Add(editorBtn);
         }
 
         private void OnGameStatusChanged()
@@ -211,20 +222,51 @@ namespace TrafficSimulator.Views
 
         private void DrawArrow(Graphics g, Rectangle rect, Direction dir)
         {
-            Point center = new(rect.X + rect.Width / 2, rect.Y + rect.Height / 2);
-
-            Point end = dir switch
+            PointF center = new(rect.X + rect.Width / 2f, rect.Y + rect.Height / 2f);
+            float length = rect.Width * 0.25f;
+            float headSize = rect.Width * 0.25f;
+            PointF end = dir switch
             {
-                Direction.Up => new(center.X, rect.Top + 4),
-                Direction.Down => new(center.X, rect.Bottom - 4),
-                Direction.Left => new(rect.Left + 4, center.Y),
-                Direction.Right => new(rect.Right - 4, center.Y),
+                Direction.Up => new(center.X, center.Y - length),
+                Direction.Down => new(center.X, center.Y + length),
+                Direction.Left => new(center.X - length, center.Y),
+                Direction.Right => new(center.X + length, center.Y),
                 _ => center
             };
-
-            using Pen pen = new Pen(Color.White, 2);
+            using Pen pen = new(Color.White, 2);
             g.DrawLine(pen, center, end);
+
+            PointF[] arrowHead = dir switch
+            {
+                Direction.Up => new[]
+                {
+            new PointF(end.X, end.Y - headSize),
+            new PointF(end.X - headSize / 2, end.Y),
+            new PointF(end.X + headSize / 2, end.Y)
+        },
+                Direction.Down => new[]
+                {
+            new PointF(end.X, end.Y + headSize),
+            new PointF(end.X - headSize / 2, end.Y),
+            new PointF(end.X + headSize / 2, end.Y)
+        },
+                Direction.Left => new[]
+                {
+            new PointF(end.X - headSize, end.Y),
+            new PointF(end.X, end.Y - headSize / 2),
+            new PointF(end.X, end.Y + headSize / 2)
+        },
+                Direction.Right => new[]
+                {
+            new PointF(end.X + headSize, end.Y),
+            new PointF(end.X, end.Y - headSize / 2),
+            new PointF(end.X, end.Y + headSize / 2)
+        },
+                _ => Array.Empty<PointF>()
+            };
+            g.FillPolygon(Brushes.White, arrowHead);
         }
+
 
         private void DrawCarArrow(Graphics g, Rectangle rect, Direction dir)
         {

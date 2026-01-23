@@ -18,56 +18,63 @@ namespace TrafficSimulator.Controllers
             _generator = new CarGenerator(map);
         }
 
+        // Добавьте публичный метод (инкапсуляция OK)
+        public Map ExportMap() => _map;
+
         public void NextStep()
         {
-            if (Status == GameStatus.GameOver)
-                return;
-
+            if (Status == GameStatus.GameOver) return;
             _stepCount++;
 
-            // 1. Генерация машин (каждый второй тик)
+            // 1. Генерация машин (каждые 2 тика)
             if (_stepCount % 2 == 0)
             {
                 var newCars = _generator.GenerateCars(Cars);
-
-                // Проверяем возможность генерации новых машин
                 var entryPoints = _map.Cells.Where(c => c.Element is EntryPoint).ToList();
-                var occupiedEntryPoints = Cars.Where(c => c.CurrentCell.Element is EntryPoint)
-                                              .Select(c => c.CurrentCell)
-                                              .ToList();
-
-                // Если есть EntryPoint, но ни одной машины не было сгенерировано
-                // (все EntryPoint заняты)
                 if (entryPoints.Any() && newCars.Count == 0)
                 {
                     Status = GameStatus.GameOver;
                     GameStatusChanged?.Invoke();
                     return;
                 }
-
                 Cars.AddRange(newCars);
             }
 
-            // 2. Рассчитываем перемещения
-            var moves = new Dictionary<Car, Cell>();
-
-            foreach (var car in Cars)
+            // ФАЗА 1: Выезды с перекрёстков
+            var crossroadMoves = new Dictionary<Car, Cell>();
+            foreach (var car in Cars.ToList())
             {
-                var next = GetNextCell(car);
-                if (next != null)
-                    moves[car] = next;
+                if (car.CurrentCell.Element is Crossroad cross)
+                {
+                    var next = GetNextCell(car);
+                    if (next != null) crossroadMoves[car] = next;
+                }
             }
+            foreach (var pair in crossroadMoves)
+                pair.Key.MoveTo(pair.Value);
 
-            // 3. Применяем перемещения
-            foreach (var pair in moves)
+            Cars.RemoveAll(c => c.CurrentCell.Element is ExitPoint);
+
+            // ФАЗА 2: Остальные движения
+            var normalMoves = new Dictionary<Car, Cell>();
+            foreach (var car in Cars.ToList())
             {
-                var car = pair.Key;
-                var nextCell = pair.Value;
-
-                car.MoveTo(nextCell);
+                if (!(car.CurrentCell.Element is Crossroad))
+                {
+                    var next = GetNextCell(car);
+                    if (next != null) normalMoves[car] = next;
+                }
             }
+            // Разрешение конфликтов: первая машина
+            var filteredMoves = new Dictionary<Car, Cell>();
+            foreach (var group in normalMoves.GroupBy(kv => kv.Value))
+            {
+                var winner = group.First();
+                filteredMoves[winner.Key] = winner.Value;
+            }
+            foreach (var pair in filteredMoves)
+                pair.Key.MoveTo(pair.Value);
 
-            // 4. Удаляем машины на выходах
             Cars.RemoveAll(c => c.CurrentCell.Element is ExitPoint);
         }
 
@@ -79,25 +86,16 @@ namespace TrafficSimulator.Controllers
         {
             var current = car.CurrentCell;
 
-            // ---- ПЕРЕКРЁСТОК ----
+            // ---- НА ПЕРЕКРЁСТКЕ (без изменений) ----
             if (current.Element is Crossroad cross)
             {
                 var allowedDirs = cross.TrafficLight.State == TrafficLightState.VerticalGreen
                     ? new[] { Direction.Up, Direction.Down }
                     : new[] { Direction.Left, Direction.Right };
-
-                // Сначала прямо, потом направо
-                var candidates = new[]
-                {
-                    car.Direction,
-                    TurnRight(car.Direction)
-                };
-
+                var candidates = new[] { car.Direction, TurnRight(car.Direction) };
                 foreach (var dir in candidates)
                 {
-                    if (!allowedDirs.Contains(dir))
-                        continue;
-
+                    if (!allowedDirs.Contains(dir)) continue;
                     var next = GetCellInDirection(current, dir);
                     if (next != null && IsCellFree(next))
                     {
@@ -105,17 +103,38 @@ namespace TrafficSimulator.Controllers
                         return next;
                     }
                 }
+                return null;
+            }
 
-                return null; // ждём
+            // ---- ПЕРЕД ПЕРЕКРЁСТКОМ (НОВОЕ!) ----
+            var straight = GetCellInDirection(current, car.Direction);
+            if (straight == null) return null;
+
+            if (straight.Element is Crossroad nextCross)
+            {
+                if (!IsCellFree(straight)) return null;
+
+                // МОЖНО ЗАЕХАТЬ ПРИ ЛЮБОМ СВЕТЕ, если есть ВЫЕЗД по разрешению
+                var allowedDirs = nextCross.TrafficLight.State == TrafficLightState.VerticalGreen
+                    ? new[] { Direction.Up, Direction.Down }
+                    : new[] { Direction.Left, Direction.Right };
+
+                // Проверяем возможные выезды (прямо/направо)
+                var candidates = new[] { car.Direction, TurnRight(car.Direction) };
+                bool hasAllowedExit = candidates.Any(dir =>
+                    allowedDirs.Contains(dir) &&
+                    GetCellInDirection(straight, dir) is Cell outCell &&
+                    IsCellFree(outCell)
+                );
+
+                if (hasAllowedExit) return straight;  // Заезжаем!
+                return null;
             }
 
             // ---- ОБЫЧНАЯ ДОРОГА ----
-            var straight = GetCellInDirection(current, car.Direction);
-            if (straight != null && IsCellFree(straight))
-                return straight;
-
-            return null;
+            return IsCellFree(straight) ? straight : null;
         }
+
 
         // =========================
         // ВСПОМОГАТЕЛЬНЫЕ МЕТОДЫ

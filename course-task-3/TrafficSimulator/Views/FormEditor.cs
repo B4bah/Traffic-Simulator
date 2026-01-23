@@ -57,6 +57,12 @@ public class FormEditor : Form
         Controls.Add(CreateSimulationButton("В симуляцию", 560));
     }
 
+    public void LoadMap(Map map)
+    {
+        _controller.Map = map;
+        _canvas.Invalidate();  // Перерисовка
+    }
+
     private Button CreateButton(string text, int left, EditorTool tool)
     {
         var btn = new Button { Text = text, Left = left, Top = 10 };
@@ -66,32 +72,51 @@ public class FormEditor : Form
 
     private Button CreateSimulationButton(string text, int left)
     {
-        var btn = new Button { Text = text, Left = left, Top = 10 };
+        var btn = new Button
+        {
+            Text = text,
+            Left = left,
+            Top = 10,
+            AutoSize = true,
+            AutoSizeMode = AutoSizeMode.GrowAndShrink
+        };
         btn.Click += (_, _) =>
         {
-            // Передаём текущую карту в симуляцию
+            if (!_controller.IsValidForSimulation())
+            {
+                MessageBox.Show(
+                    "Карта недействительна для симуляции!\n" +
+                    "Нужны: хотя бы 1 вход (зелёный), 1 выход (красный) И путь от входа к выходу по дорогам/перекрёсткам.",
+                    "Ошибка валидации", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             FormSimulation simForm = new FormSimulation(_controller.Map);
             simForm.Show();
-            this.Hide(); // можно скрыть редактор
+            this.Hide();
         };
         return btn;
     }
 
+
     private void Canvas_MouseClick(object? sender, MouseEventArgs e)
     {
-        if (_controller.CurrentTool == EditorTool.Road)
-            return;
-
         int x = e.X / CellSize;
         int y = e.Y / CellSize;
 
         if (e.Button == MouseButtons.Right)
-            _controller.HandleRightClick(x, y);
+        {
+            _controller.HandleRightClick(x, y);  // ← ПКМ ВСЕГДА удаляет
+        }
         else if (e.Button == MouseButtons.Left)
-            _controller.HandleClick(x, y);
+        {
+            if (_controller.CurrentTool != EditorTool.Road)
+                _controller.HandleClick(x, y);  // ← ЛКМ только НЕ-дорогу
+        }
 
         _canvas.Invalidate();
     }
+
 
     private void Canvas_Paint(object? sender, PaintEventArgs e)
     {
